@@ -1,0 +1,5 @@
+# Gesundheitsdaten und Secrets nie committen
+*.csv
+.env
+__pycache__/
+.DS_Store
